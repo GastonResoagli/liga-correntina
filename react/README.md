@@ -10,3 +10,10 @@
 El pedido está incompleto a propósito: descubrí qué falta decidir.
 
 Probar a mano: `npm run dev`
+
+## Tarjeta de partido (implementada)
+
+La portada muestra cada partido en una tarjeta: local, marcador y visitante. El ganador va en negrita
+con la etiqueta "Ganador"; un empate dice "Empate" y un partido sin jugar muestra "vs" y "Pendiente".
+Probar: `npm run dev` y mirar las 12 tarjetas debajo de los equipos. Tests: `npm test`, `npm run e2e`.
+Spec: `specs/tarjeta-partido/`.
