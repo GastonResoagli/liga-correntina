@@ -24,3 +24,9 @@ Los datos se guardan en memoria.
 El pedido está incompleto a propósito: descubrí qué falta decidir.
 
 Probar a mano: `npm run dev` (puerto 3000)
+
+## Implementado (spec: `specs/partidos/`)
+
+- `POST /partidos`: valida campos, goles enteros ≥ 0 y equipos existentes y distintos. Responde `201` con el `id` asignado, `400` si es inválido y `409` si el partido ya existe en esa fecha.
+- `GET /equipos/{id}/partidos`: partidos del equipo como local o visitante, por fecha. `404` si el equipo no existe.
+- Probar: `npm run dev`, hacer un POST a `/partidos` con un partido nuevo y después `GET /equipos/<local>/partidos`.
